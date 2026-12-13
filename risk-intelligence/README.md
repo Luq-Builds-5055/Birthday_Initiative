@@ -14,9 +14,9 @@ A Streamlit + Google Gemini academic prototype for source-based strategic analys
 
 ## Deploy this branch to Streamlit Community Cloud
 
-This project lives in the `risk-intelligence/` folder on the `risk-intelligence-app` branch of the existing GitHub repository.
+This project is committed to a dedicated branch, leaving the repository's existing `main` branch unchanged.
 
-1. Open [Streamlit Community Cloud](https://share.streamlit.io/) and sign in.
+1. Open [Streamlit Community Cloud](https://share.streamlit.io/) and sign in with the GitHub account that has access to this repository.
 2. Choose **Create app**.
 3. Repository: `Luq-Builds-5055/Archive---Ihs`
 4. Branch: `risk-intelligence-app`
@@ -25,7 +25,7 @@ This project lives in the `risk-intelligence/` folder on the `risk-intelligence-
    ```toml
    GEMINI_API_KEY = "YOUR_GEMINI_API_KEY"
    ```
-7. Deploy. Streamlit will assign a public `streamlit.app` URL.
+7. Select Python 3.12 if prompted, then deploy. Streamlit will assign a public `streamlit.app` URL.
 8. Test upload, URL retrieval, both analysis types, risk generation, editing and exports.
 
 Never commit the API key, Streamlit secrets, confidential documents or personal information.
@@ -34,11 +34,11 @@ Never commit the API key, Streamlit secrets, confidential documents or personal 
 
 - `app.py` is the Streamlit entry point. It loads the compressed source bundle in `app_source.part01.b64` through `app_source.part05.b64`.
 - The complete readable `app.py` source is also provided in the downloadable application ZIP package.
-- `requirements.txt`, `.python-version` and `.streamlit/config.toml` configure the hosted environment.
+- `requirements.txt`, `.python-version` and `.streamlit/config.toml` configure the hosted environment. A root `.streamlit/config.toml` is included for Community Cloud.
 
 ## Run locally using the downloadable package
 
-The application ZIP contains the readable source file and the full documentation. Extract it, install dependencies from `requirements.txt`, set `GEMINI_API_KEY` as an environment variable and run `streamlit run app.py`.
+The application ZIP contains the readable source file and full documentation. Extract it, install dependencies from `requirements.txt`, set `GEMINI_API_KEY` as an environment variable and run `streamlit run app.py`.
 
 ## Risk scoring
 
